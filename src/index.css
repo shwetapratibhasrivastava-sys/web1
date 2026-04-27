@@ -1,0 +1,23 @@
+@import "tailwindcss";
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500&display=swap');
+
+/* Global Typography */
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 5vw, 4rem);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  font-weight: 700;
+  color: rgb(0, 0, 0);
+}
+
+p 
+{
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  letter-spacing: 0.02em;
+  line-height: 1.7;
+  font-weight: 400;
+  color: rgb(0, 0, 0);
+}
